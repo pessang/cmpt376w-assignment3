@@ -1,6 +1,6 @@
 # LogLens
 
-LogLens is local command-line Python script that counts records in your CSV log files. It is aimed for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. It reads CSV file and count record by log level but does not modify the file. Your data is only processed locally.
+LogLens is local command-line Python script. It counts records for selected CSV log files. It is aimed for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. It reads CSV file and count record by log level but does not modify the file. Your data is only processed locally.
 
 ## Requirements
 
@@ -8,9 +8,9 @@ You need Python 3.10 or newer. Only require python standard library.
 
 ## Get started
 
-Follow [LogLens installation and setup guide](docs/INSTALL.md) to get started.
+Follow instruction for [LogLens installation](docs/INSTALL.md) to get started.
 
-After installation open a terminal in the repository root and run following command.
+After finishing the installation open a terminal in the repository root and run the command below.
 
 Counts error records in sample CSV:
 
@@ -36,7 +36,7 @@ Expected result:
 Records matching ALL: 6
 ```
 
-If your using different Python launcher `python3` or `py`, replace `python` with that.
+If you are using different Python launcher such as `python3` or `py`, replace `python` with that.
 
 python3:
 
@@ -52,7 +52,7 @@ py loglens.py --file data/sample_logs.csv
 
 ## Using the program with your own CSV
 
-Your CSV must have header named exactly `timestamp`, `level`, and `message` and replace `data/sample_logs.csv` with your CSV file path.
+To use your own CSV file you must have header named exactly `timestamp`, `level`, and `message`. Also, replace `data/sample_logs.csv` with your CSV file path.
 
 ## Arguments
 
