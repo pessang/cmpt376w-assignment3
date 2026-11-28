@@ -54,5 +54,12 @@ After the check is completed go to [README to see usage example](../README.md) o
 
 ## Troubleshooting
 
-`File not found.` Check if you terminal is in root repository which is folder containing loglens.py Check the file path, 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+**File not found:** Check if you terminal is in root repository which is folder containing loglens.py Check the file path, `--file`, is the correct path to CSV file.
+
+**Python launcher error:** If `python` does not work use `python3` or `py`. Use Python 3.10 or newer.
+
+**CSV header error:** Check you named CSV column header exactly `timestamp`, `level`, and `message`.
+
+**Log level error:** Check you used `INFO`, `WARN`, and `ERROR` and in uppercase for `--level`.  
+
+If none of this works, open a public GitHub issue and attach sanitized or minimal example CSV so the team can investigate.
