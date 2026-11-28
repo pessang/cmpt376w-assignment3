@@ -1,6 +1,6 @@
 # How to install LogLens and use it
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+LogLens is executed from the root repository. Does not require any third-party dependencies, no need to install anything using pip.
 
 ## Requirements
 
@@ -22,7 +22,7 @@ Python 3.10 or newer
 
 2. Navigate to extracted folder where it has loglens.py and data foler (root repository)
 
-3. Run command
+3. Run command listed on [Check setup](docs/INSTALL.md##check setup)
 
 ## Check setup
 
