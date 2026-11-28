@@ -22,7 +22,7 @@ Python 3.10 or newer
 
 2. Navigate to extracted folder where it has loglens.py and data foler (root repository)
 
-3. Run command listed on [Check setup](docs/INSTALL.md#check-setup)
+3. Run command listed on [Check setup](INSTALL.md##check-setup)
 
 ## Check setup
 
