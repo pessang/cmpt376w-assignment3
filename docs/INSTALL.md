@@ -2,21 +2,53 @@
 
 These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
 
-## Things you need
+## Requirements
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+Python 3.10 or newer
 
-## Getting the program
+## Downloading the project 
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
+1. Go to main page of LogLens GitHub repository
 
-Run this command:
+2. Select Code 
 
-pip install loglens
+3. Select Download ZIP
 
-Then move on to the next step.
+4. Extract the ZIP
+
+## Opening the project
+
+1. Open terminal
+
+2. Navigate to extracted folder where it has loglens.py and data foler (root repository)
+
+3. Run command
+
+## Check setup
+
+Run this command to count error records:
+
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+
+Expected result:
+
+```text
+Records matching ALL: 2
+```
+
+Count all records:
+
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+
+Expected result:
+
+```text
+Records matching ALL: 6
+```
 
 ## Running a check
 
