@@ -50,13 +50,15 @@ py:
 py loglens.py --file data/sample_logs.csv
 ```
 
-## Using the program
+## Using the program with your own CSV
 
-Run the following command after you have found the correct folder:
+Your CSV must have header named exactly `timestamp`, `level`, and `message` and replace `data/sample_logs.csv` with your CSV file path.
 
-`loglens --input mylog.csv --severity error`
+## Arguments
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+`--file` is required. Specifies which CSV file to read.
+
+`--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. Omit `--level` to count all records.
 
 ## Input format
 
