@@ -13,6 +13,7 @@ Follow [LogLens installation and setup guide](docs/INSTALL.md) to get started.
 After installation open a terminal in the repository root and
 
 run following command that counts error records in sample CSV:
+
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
 ```
@@ -22,6 +23,8 @@ Expected result:
 ```text
 Records matching ALL: 2
 ```
+
+Count all records:
 
 ```bash
 python loglens.py --file data/sample_logs.csv
@@ -33,7 +36,7 @@ Expected result:
 Records matching ALL: 6
 ```
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
+If your using different python launcher pyhton3 or py, replace python with that.
 
 ## Using the program
 
