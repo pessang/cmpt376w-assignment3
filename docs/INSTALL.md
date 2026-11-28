@@ -35,7 +35,7 @@ python loglens.py --file data/sample_logs.csv --level ERROR
 Expected result:
 
 ```text
-Records matching ALL: 2
+Records matching ERROR: 2
 ```
 
 Count all records:
