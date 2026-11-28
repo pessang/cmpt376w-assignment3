@@ -62,4 +62,4 @@ After the check is completed go to [README to see usage example](../README.md) o
 
 **Log level error:** Check you used `INFO`, `WARN`, or `ERROR` and in uppercase for `--level`.  
 
-If none of this works, open a public GitHub issue, describe the problem and attach sanitized or minimal example CSV so the team can investigate. **DO not post any private or sensitive CSV log data to public**
+If none of this works, open a public GitHub issue, describe the problem and attach sanitized or minimal example CSV so the team can investigate. **Do not post any private or sensitive CSV log data to public**
