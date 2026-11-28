@@ -10,9 +10,9 @@ You need Python 3.10 or newer. Only require python standard library.
 
 Follow [LogLens installation and setup guide](docs/INSTALL.md) to get started.
 
-After installation open a terminal in the repository root and
+After installation open a terminal in the repository root and run following command.
 
-run following command that counts error records in sample CSV:
+Counts error records in sample CSV:
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
@@ -24,7 +24,7 @@ Expected result:
 Records matching ERROR: 2
 ```
 
-Count all records:
+Count all records in sample CSV:
 
 ```bash
 python loglens.py --file data/sample_logs.csv
