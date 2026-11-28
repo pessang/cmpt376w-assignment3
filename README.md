@@ -36,7 +36,7 @@ Expected result:
 Records matching ALL: 6
 ```
 
-If your using different Python launcher `pyhton3` or `py`, replace `python` with that.
+If your using different Python launcher `python3` or `py`, replace `python` with that.
 
 python3:
 
