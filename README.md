@@ -1,6 +1,6 @@
 # LogLens - find all your log problems fast
 
-LogLens is a really simple program that tells you what's happening in your logs. It is useful for developers, IT staff, customers, and anybody who has a computer. You don't really need to know anything about log files to get started. It finds problems in your files, so you can use it to make decisions about your system. Your data is always 100% secure.
+LogLens is a command line Python script that counts records in your CSV log files. It is aimed for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. It reads CSV file and count record by log level but does not modify the file. Your data is only process locally.
 
 ## Requirements
 
@@ -60,10 +60,12 @@ Your CSV must have header named exactly `timestamp`, `level`, and `message` and 
 
 `--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. Omit `--level` to count all records.
 
-## Input format
+To find valid options run this from the root:
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+```bash
+python loglens.py --help
+```
 
-## Questions
+## Troubleshooting
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+Check [troubleshooting in installation guide](docs/INSTALL.md#troubleshooting) to get help with CSV header, file path, and Python.
