@@ -60,6 +60,6 @@ After the check is completed go to [README to see usage example](../README.md) o
 
 **CSV header error:** Check you named CSV column header exactly `timestamp`, `level`, and `message`.
 
-**Log level error:** Check you used `INFO`, `WARN`, and `ERROR` and in uppercase for `--level`.  
+**Log level error:** Check you used `INFO`, `WARN`, or `ERROR` and in uppercase for `--level`.  
 
-If none of this works, open a public GitHub issue and attach sanitized or minimal example CSV so the team can investigate.
+If none of this works, open a public GitHub issue, describe the problem and attach sanitized or minimal example CSV so the team can investigate. **DO not post any private or sensitive CSV log data to public**
