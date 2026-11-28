@@ -58,7 +58,7 @@ After the check is completed go to [README to see usage example](../README.md) o
 
 **Python launcher error:** If `python` does not work use `python3` or `py`. Use Python 3.10 or newer.
 
-**CSV header error:** Check you named CSV column header exactly `timestamp`, `level`, and `message`.
+**CSV header error:** Check if you named CSV column header correctly to `timestamp`, `level`, and `message`.
 
 **Log level error:** Check you used `INFO`, `WARN`, or `ERROR` and in uppercase for `--level`.  
 
