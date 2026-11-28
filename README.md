@@ -36,7 +36,19 @@ Expected result:
 Records matching ALL: 6
 ```
 
-If your using different python launcher pyhton3 or py, replace python with that.
+If your using different Python launcher `pyhton3` or `py`, replace `python` with that.
+
+python3:
+
+```bash
+python3 loglens.py --file data/sample_logs.csv
+```
+
+py:
+
+```bash
+py loglens.py --file data/sample_logs.csv
+```
 
 ## Using the program
 
