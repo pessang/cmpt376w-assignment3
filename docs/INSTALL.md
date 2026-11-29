@@ -54,7 +54,7 @@ After the check is completed go to [README to see usage examples](../README.md) 
 
 ## Troubleshooting
 
-**File not found:** Check if your terminal is in root repository. Check the file path, `--file`, is the correct path to CSV file.
+**File not found:** Check if your terminal is in root repository. Check the file path is the correct path to CSV file which is written after `--file` argument.
 
 **Python launcher error:** If `python` does not work use `python3` or `py`. Use Python 3.10 or newer.
 
