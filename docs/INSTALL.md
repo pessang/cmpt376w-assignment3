@@ -4,7 +4,7 @@ LogLens is executed from the root repository. Does not require any third-party d
 
 ## Requirements
 
-Python 3.10 or newer
+You need Python 3.10 or newer.
 
 ## Downloading the project 
 
@@ -20,7 +20,7 @@ Python 3.10 or newer
 
 1. Open terminal
 
-2. Navigate to extracted folder where it has loglens.py and data foler (root repository)
+2. Navigate to extracted folder where it has loglens.py (root repository)
 
 3. Run command listed on [Check setup](INSTALL.md#check-setup)
 
@@ -50,7 +50,7 @@ Expected result:
 Records matching ALL: 6
 ```
 
-After the check is completed go to [README to see usage example](../README.md) of filtering it by log level or count records in your own CSV file.
+After the check is completed go to [README to see usage examples](../README.md) such as using your own CSV file.
 
 ## Troubleshooting
 
