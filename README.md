@@ -1,6 +1,6 @@
 # LogLens
 
-LogLens is Python script that runs in your local computer with command line. It is for undergraduate computing students and new technical interns who has understanding in CSV and experience with using terminal. It reads CSV file and count record by log level but does not modify the file. Your data is only processed locally.
+LogLens is Python script that runs in your local computer with command line. It is for undergraduate computing students and new technical interns who understand and experience with CSV and terminal. It reads CSV file and count record by log level but does not modify the file. Your CSV file data does not process outside of your computer.
 
 ## Requirements
 
@@ -58,7 +58,7 @@ For your own CSV file you must have header named exactly `timestamp`, `level`, a
 
 `--file` is required. It specifies file path to CSV file that you want to use.
 
-`--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. Remove `--level` from command to count all records.
+`--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. To count all records remove `--level` from command.
 
 To find other possible options use following command from the root repository:
 
