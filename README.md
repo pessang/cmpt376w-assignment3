@@ -52,15 +52,15 @@ py loglens.py --file data/sample_logs.csv
 
 ## Using the program with your own CSV
 
-To use your own CSV file you must have header named exactly `timestamp`, `level`, and `message`. Also, replace `data/sample_logs.csv` with your CSV file path.
+For your own CSV file you must have header named exactly `timestamp`, `level`, and `message`. Also, replace `data/sample_logs.csv` with your CSV file path.
 
 ## Arguments
 
-`--file` is required. Specifies which CSV file to read.
+`--file` is required. It specifies file path to CSV file that you want to use.
 
-`--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. Omit `--level` to count all records.
+`--level` is optional. Use `INFO`, `WARN`, or `ERROR` in uppercase to count selected log level. Remove `--level` from command to count all records.
 
-To find valid options run this from the root:
+To find other possible options use following command from the root repository:
 
 ```bash
 python loglens.py --help
