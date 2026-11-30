@@ -66,6 +66,6 @@ To find valid options run this from the root:
 python loglens.py --help
 ```
 
-## Troubleshooting
+## Help
 
-Check [troubleshooting in installation guide](docs/INSTALL.md#troubleshooting) to get help with CSV header, file path, and Python.
+Check [Help section in installation guide](docs/INSTALL.md#troubleshooting) to get help with CSV header, file path, and Python.
