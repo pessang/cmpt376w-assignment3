@@ -52,7 +52,7 @@ Records matching ALL: 6
 
 After the check is completed go to [README to see usage examples](../README.md) such as using your own CSV file.
 
-## Troubleshooting
+## Help
 
 **File not found:** Check if your terminal is in root repository. Check the file path is the correct path to CSV file which is written after `--file` argument.
 
