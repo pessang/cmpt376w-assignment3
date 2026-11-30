@@ -1,6 +1,6 @@
-# How to install LogLens and use it
+# How to install LogLens
 
-LogLens is executed from the root repository. Does not require any third-party dependencies, no need to install anything using pip.
+Executes loglens.py from root repository. Does not require any third-party dependencies, no need to install anything using pip.
 
 ## Requirements
 
@@ -56,10 +56,10 @@ After the check is completed go to [README to see usage examples](../README.md) 
 
 **File not found:** Check if your terminal is in root repository. Check the file path is the correct path to CSV file which is written after `--file` argument.
 
-**Python launcher error:** If `python` does not work use `python3` or `py`. Use Python 3.10 or newer.
+**Python launcher error:** If `python` does not work use `python3` or `py`. Check if you are using Python 3.10 or newer.
 
 **CSV header error:** Check if you named CSV column header correctly to `timestamp`, `level`, and `message`.
 
-**Log level error:** Check you used `INFO`, `WARN`, or `ERROR` and in uppercase for `--level`.  
+**Log level error:** Check you used `INFO`, `WARN`, or `ERROR` and in uppercase for `--level` argument.  
 
-If none of this works, open a public GitHub issue, describe the problem and attach sanitized or minimal example CSV so the team can investigate. **Do not post any private or sensitive CSV log data to public**
+If none of this works, open a public GitHub issue, describe the problem and attach sanitized or small sample CSV so the team can investigate. **Do not post any private or sensitive CSV log data to public**
