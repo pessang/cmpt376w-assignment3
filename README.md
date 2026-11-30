@@ -68,4 +68,4 @@ python loglens.py --help
 
 ## Help
 
-Check [Help section in installation guide](docs/INSTALL.md#troubleshooting) to get help with CSV header, file path, and Python.
+Check [Help section in installation guide](docs/INSTALL.md#help) to get help with CSV header, file path, and Python.
